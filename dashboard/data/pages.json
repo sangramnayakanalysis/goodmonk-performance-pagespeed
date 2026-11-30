@@ -56,8 +56,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 951,
-    "failed_runs": 269
+    "total_runs": 952,
+    "failed_runs": 270
   },
   {
     "name": "Shop All",
@@ -65,18 +65,18 @@
     "url": "https://www.goodmonk.in/collections/all",
     "latest": {
       "Date": "2026-11-30",
-      "Time": "05:02:01",
-      "Performance Score": 52,
+      "Time": "10:44:46",
+      "Performance Score": 51,
       "Grade": "D",
-      "LCP": 14.15,
-      "Onload": 5.07,
-      "Fully Loaded": 8.76,
+      "LCP": 5.85,
+      "Onload": 1.37,
+      "Fully Loaded": 4.31,
       "TTFB": 0.01,
-      "CLS": 0,
-      "TBT": 0.26,
+      "CLS": 0.063,
+      "TBT": 1.19,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,599\\u00a0KiB\", \"savings\": 1990, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 58\\u00a0KiB\", \"savings\": 50, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 10\\u00a0ms\", \"savings\": 14, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 58\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 10\\u00a0ms\", \"savings\": 12, \"unit\": \"millisecond\"}]",
       "_page_name": "Shop All",
       "_sheet_name": "Shop_All",
       "_url": "https://www.goodmonk.in/collections/all"
@@ -87,30 +87,24 @@
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "yellow"
+      "tbt": "red"
     },
-    "score_trend": -12,
+    "score_trend": -13,
     "top_opportunities": [
-      {
-        "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,599\u00a0KiB",
-        "savings": 1990,
-        "unit": "millisecond"
-      },
       {
         "title": "Reduce unused CSS",
         "display_value": "Est savings of 58\u00a0KiB",
-        "savings": 50,
+        "savings": 150,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 10\u00a0ms",
-        "savings": 14,
+        "savings": 12,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 954,
+    "total_runs": 955,
     "failed_runs": 267
   },
   {
@@ -119,46 +113,52 @@
     "url": "https://www.goodmonk.in/products/good-monk",
     "latest": {
       "Date": "2026-11-30",
-      "Time": "05:03:12",
-      "Performance Score": 63,
-      "Grade": "D",
-      "LCP": 5.63,
-      "Onload": 1.52,
-      "Fully Loaded": 5.36,
-      "TTFB": 0.01,
-      "CLS": 0.067,
-      "TBT": 0.44,
+      "Time": "10:45:01",
+      "Performance Score": 37,
+      "Grade": "F",
+      "LCP": 14.57,
+      "Onload": 2.47,
+      "Fully Loaded": 8.75,
+      "TTFB": 0.02,
+      "CLS": 0,
+      "TBT": 1.55,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,598\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 15, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,598\\u00a0KiB\", \"savings\": 750, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 44\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 19, \"unit\": \"millisecond\"}]",
       "_page_name": "FNM",
       "_sheet_name": "FNM",
       "_url": "https://www.goodmonk.in/products/good-monk"
     },
-    "status_color": "green",
+    "status_color": "red",
     "metric_tiers": {
-      "score": "green",
+      "score": "red",
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "yellow"
+      "tbt": "red"
     },
-    "score_trend": 26,
+    "score_trend": 0,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
         "display_value": "Est savings of 1,598\u00a0KiB",
+        "savings": 750,
+        "unit": "millisecond"
+      },
+      {
+        "title": "Reduce unused CSS",
+        "display_value": "Est savings of 44\u00a0KiB",
         "savings": 150,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 15,
+        "savings": 19,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 948,
+    "total_runs": 949,
     "failed_runs": 349
   },
   {
@@ -212,8 +212,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 943,
-    "failed_runs": 334
+    "total_runs": 944,
+    "failed_runs": 335
   },
   {
     "name": "Fiber Fix",
@@ -221,18 +221,18 @@
     "url": "https://www.goodmonk.in/products/fiber-fix",
     "latest": {
       "Date": "2026-11-30",
-      "Time": "05:02:29",
-      "Performance Score": 40,
-      "Grade": "F",
-      "LCP": 14.42,
-      "Onload": 2.41,
-      "Fully Loaded": 8.96,
+      "Time": "10:45:45",
+      "Performance Score": 55,
+      "Grade": "D",
+      "LCP": 19.56,
+      "Onload": 4.3,
+      "Fully Loaded": 10.26,
       "TTFB": 0.02,
       "CLS": 0,
-      "TBT": 1.2,
+      "TBT": 0.19,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,573\\u00a0KiB\", \"savings\": 620, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 16, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,598\\u00a0KiB\", \"savings\": 1490, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 16, \"unit\": \"millisecond\"}]",
       "_page_name": "Fiber Fix",
       "_sheet_name": "FF",
       "_url": "https://www.goodmonk.in/products/fiber-fix"
@@ -243,14 +243,14 @@
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "red"
+      "tbt": "green"
     },
-    "score_trend": 19,
+    "score_trend": 34,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,573\u00a0KiB",
-        "savings": 620,
+        "display_value": "Est savings of 1,598\u00a0KiB",
+        "savings": 1490,
         "unit": "millisecond"
       },
       {
@@ -260,7 +260,7 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 949,
+    "total_runs": 950,
     "failed_runs": 305
   },
   {
@@ -314,8 +314,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 947,
-    "failed_runs": 337
+    "total_runs": 948,
+    "failed_runs": 338
   },
   {
     "name": "Berries",
