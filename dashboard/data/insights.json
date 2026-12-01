@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T02:52:15+05:30",
-  "business_score": 22.6,
+  "generated_at": "2026-12-01T13:43:34+05:30",
+  "business_score": 20.1,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
     "performance": 39.1,
     "journey": 0.0,
     "alerts": 0.0,
-    "availability": 70.0
+    "availability": 45.0
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
   "critical_issues_count": 6,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 0,
+  "pages_slower_than_yesterday": 2,
   "most_common_issue": {
     "title": "Reduce unused JavaScript",
     "page_count": 16
@@ -22,12 +22,6 @@
     {
       "name": "Assorted",
       "score": 33,
-      "status_color": "red",
-      "top_issue_title": "Reduce unused JavaScript"
-    },
-    {
-      "name": "Homepage",
-      "score": 34,
       "status_color": "red",
       "top_issue_title": "Reduce unused JavaScript"
     },
@@ -45,6 +39,12 @@
     },
     {
       "name": "H50+",
+      "score": 38,
+      "status_color": "red",
+      "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "Fiber Fix",
       "score": 38,
       "status_color": "red",
       "top_issue_title": "Reduce unused JavaScript"
@@ -2379,17 +2379,17 @@
     },
     {
       "date": "2026-12-01",
-      "business_score": 22.6,
-      "average_score": 39.11,
+      "business_score": 20.1,
+      "average_score": 39.12,
       "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 34,
-        "Shop All": 44,
-        "FNM": 47,
+        "Homepage": 63,
+        "Shop All": 51,
+        "FNM": 44,
         "H50+": 38,
-        "Fiber Fix": 47,
+        "Fiber Fix": 38,
         "Plant Protein Roti": 36,
         "Berries": 52,
         "Orange": 36,
@@ -2563,17 +2563,17 @@
     },
     {
       "date": "2026-12-01",
-      "business_score": 22.6,
-      "average_score": 39.11,
+      "business_score": 20.1,
+      "average_score": 39.12,
       "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 34,
-        "Shop All": 44,
-        "FNM": 47,
+        "Homepage": 63,
+        "Shop All": 51,
+        "FNM": 44,
         "H50+": 38,
-        "Fiber Fix": 47,
+        "Fiber Fix": 38,
         "Plant Protein Roti": 36,
         "Berries": 52,
         "Orange": 36,
