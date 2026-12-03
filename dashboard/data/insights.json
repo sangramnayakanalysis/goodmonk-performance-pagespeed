@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02T21:51:35+05:30",
-  "business_score": 20.2,
+  "generated_at": "2026-12-03T14:02:11+05:30",
+  "business_score": 22.7,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
-    "performance": 39.1,
+    "performance": 39.2,
     "journey": 0.0,
     "alerts": 0.0,
-    "availability": 45.0
+    "availability": 70.0
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
-  "critical_issues_count": 6,
+  "critical_issues_count": 5,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 6,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Reduce unused JavaScript",
-    "page_count": 12
+    "page_count": 15
   },
   "top_slow_pages": [
     {
@@ -32,19 +32,19 @@
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Plant Protein Roti",
-      "score": 34,
-      "status_color": "red",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
       "name": "Pineapple",
       "score": 37,
       "status_color": "red",
       "top_issue_title": "Reduce unused JavaScript"
     },
     {
-      "name": "H50+",
+      "name": "FNM",
+      "score": 38,
+      "status_color": "red",
+      "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "Plant Protein Roti",
       "score": 38,
       "status_color": "red",
       "top_issue_title": "Reduce unused JavaScript"
@@ -78,32 +78,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-09-04",
-      "business_score": 19.1,
-      "average_score": 36.52,
-      "critical_count": 6,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 8,
-      "page_scores": {
-        "Homepage": 38,
-        "Shop All": 47,
-        "FNM": 27,
-        "H50+": 22,
-        "Fiber Fix": 47,
-        "Plant Protein Roti": 52,
-        "Berries": 61,
-        "Orange": 37,
-        "Pineapple": 61,
-        "Mango": 40,
-        "Assorted": 50,
-        "Milk Mix Strawberry": 53,
-        "Milk Mix Vanilla": 35,
-        "Milk Mix Chocolate": 43,
-        "Slimbiotics": 52,
-        "Weight Management": 24
-      }
-    },
     {
       "date": "2026-09-05",
       "business_score": 19.1,
@@ -2402,35 +2376,35 @@
         "Slimbiotics": 51,
         "Weight Management": 48
       }
+    },
+    {
+      "date": "2026-12-03",
+      "business_score": 22.7,
+      "average_score": 39.16,
+      "critical_count": 5,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
+      "page_scores": {
+        "Homepage": 45,
+        "Shop All": 57,
+        "FNM": 38,
+        "H50+": 54,
+        "Fiber Fix": 47,
+        "Plant Protein Roti": 38,
+        "Berries": 63,
+        "Orange": 52,
+        "Pineapple": 37,
+        "Mango": 59,
+        "Assorted": 40,
+        "Milk Mix Strawberry": 31,
+        "Milk Mix Vanilla": 29,
+        "Milk Mix Chocolate": 51,
+        "Slimbiotics": 51,
+        "Weight Management": 48
+      }
     }
   ],
   "weekly_trend": [
-    {
-      "date": "2026-11-26",
-      "business_score": 20.1,
-      "average_score": 38.97,
-      "critical_count": 5,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 3,
-      "page_scores": {
-        "Homepage": 38,
-        "Shop All": 41,
-        "FNM": 64,
-        "H50+": 33,
-        "Fiber Fix": 50,
-        "Plant Protein Roti": 37,
-        "Berries": 44,
-        "Orange": 35,
-        "Pineapple": 55,
-        "Mango": 54,
-        "Assorted": 58,
-        "Milk Mix Strawberry": 36,
-        "Milk Mix Vanilla": 54,
-        "Milk Mix Chocolate": 47,
-        "Slimbiotics": 47,
-        "Weight Management": 45
-      }
-    },
     {
       "date": "2026-11-27",
       "business_score": 22.6,
@@ -2575,6 +2549,32 @@
         "H50+": 38,
         "Fiber Fix": 52,
         "Plant Protein Roti": 34,
+        "Berries": 63,
+        "Orange": 52,
+        "Pineapple": 37,
+        "Mango": 59,
+        "Assorted": 40,
+        "Milk Mix Strawberry": 31,
+        "Milk Mix Vanilla": 29,
+        "Milk Mix Chocolate": 51,
+        "Slimbiotics": 51,
+        "Weight Management": 48
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "business_score": 22.7,
+      "average_score": 39.16,
+      "critical_count": 5,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
+      "page_scores": {
+        "Homepage": 45,
+        "Shop All": 57,
+        "FNM": 38,
+        "H50+": 54,
+        "Fiber Fix": 47,
+        "Plant Protein Roti": 38,
         "Berries": 63,
         "Orange": 52,
         "Pineapple": 37,
