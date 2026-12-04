@@ -50,27 +50,27 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 956,
-    "failed_runs": 270
+    "total_runs": 957,
+    "failed_runs": 271
   },
   {
     "name": "Shop All",
     "sheet_name": "Shop_All",
     "url": "https://www.goodmonk.in/collections/all",
     "latest": {
-      "Date": "2026-12-03",
-      "Time": "14:01:04",
-      "Performance Score": 57,
+      "Date": "2026-12-04",
+      "Time": "12:26:33",
+      "Performance Score": 56,
       "Grade": "D",
-      "LCP": 5.78,
-      "Onload": 1.38,
-      "Fully Loaded": 4.05,
-      "TTFB": 0.01,
-      "CLS": 0.01,
-      "TBT": 0.85,
+      "LCP": 5.85,
+      "Onload": 1.4,
+      "Fully Loaded": 4.41,
+      "TTFB": 0.02,
+      "CLS": 0,
+      "TBT": 0.81,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,609\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 59\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 10\\u00a0ms\", \"savings\": 14, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 59\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 19, \"unit\": \"millisecond\"}]",
       "_page_name": "Shop All",
       "_sheet_name": "Shop_All",
       "_url": "https://www.goodmonk.in/collections/all"
@@ -83,14 +83,8 @@
       "ttfb": "green",
       "tbt": "red"
     },
-    "score_trend": 16,
+    "score_trend": 11,
     "top_opportunities": [
-      {
-        "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,609\u00a0KiB",
-        "savings": 150,
-        "unit": "millisecond"
-      },
       {
         "title": "Reduce unused CSS",
         "display_value": "Est savings of 59\u00a0KiB",
@@ -99,12 +93,12 @@
       },
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 10\u00a0ms",
-        "savings": 14,
+        "display_value": "Root document took 20\u00a0ms",
+        "savings": 19,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 959,
+    "total_runs": 960,
     "failed_runs": 267
   },
   {
@@ -112,53 +106,53 @@
     "sheet_name": "FNM",
     "url": "https://www.goodmonk.in/products/good-monk",
     "latest": {
-      "Date": "2026-12-03",
-      "Time": "14:00:44",
-      "Performance Score": 38,
+      "Date": "2026-12-04",
+      "Time": "12:27:38",
+      "Performance Score": 45,
       "Grade": "F",
-      "LCP": 17.37,
-      "Onload": 3.24,
-      "Fully Loaded": 9.8,
+      "LCP": 12.46,
+      "Onload": 2.36,
+      "Fully Loaded": 7.86,
       "TTFB": 0.02,
       "CLS": 0,
-      "TBT": 1.05,
+      "TBT": 0.82,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,609\\u00a0KiB\", \"savings\": 1920, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 45\\u00a0KiB\", \"savings\": 40, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 20, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,583\\u00a0KiB\", \"savings\": 430, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 45\\u00a0KiB\", \"savings\": 120, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 21, \"unit\": \"millisecond\"}]",
       "_page_name": "FNM",
       "_sheet_name": "FNM",
       "_url": "https://www.goodmonk.in/products/good-monk"
     },
-    "status_color": "red",
+    "status_color": "yellow",
     "metric_tiers": {
-      "score": "red",
+      "score": "yellow",
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
       "tbt": "red"
     },
-    "score_trend": -26,
+    "score_trend": -3,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,609\u00a0KiB",
-        "savings": 1920,
+        "display_value": "Est savings of 1,583\u00a0KiB",
+        "savings": 430,
         "unit": "millisecond"
       },
       {
         "title": "Reduce unused CSS",
         "display_value": "Est savings of 45\u00a0KiB",
-        "savings": 40,
+        "savings": 120,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 20,
+        "savings": 21,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 953,
+    "total_runs": 954,
     "failed_runs": 349
   },
   {
@@ -206,8 +200,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 948,
-    "failed_runs": 336
+    "total_runs": 949,
+    "failed_runs": 337
   },
   {
     "name": "Fiber Fix",
@@ -266,55 +260,61 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 954,
-    "failed_runs": 305
+    "total_runs": 955,
+    "failed_runs": 306
   },
   {
     "name": "Plant Protein Roti",
     "sheet_name": "Plant Protein Roti",
     "url": "https://www.goodmonk.in/products/plant-protein-for-rotis",
     "latest": {
-      "Date": "2026-12-03",
-      "Time": "14:02:05",
-      "Performance Score": 38,
-      "Grade": "F",
-      "LCP": 18.41,
-      "Onload": 3.38,
-      "Fully Loaded": 16.54,
+      "Date": "2026-12-04",
+      "Time": "12:28:12",
+      "Performance Score": 50,
+      "Grade": "D",
+      "LCP": 21.13,
+      "Onload": 4.28,
+      "Fully Loaded": 14.54,
       "TTFB": 0.02,
       "CLS": 0,
-      "TBT": 0.91,
+      "TBT": 0.32,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fplant-protein-for-rotis&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,574\\u00a0KiB\", \"savings\": 1200, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 21, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,599\\u00a0KiB\", \"savings\": 1550, \"unit\": \"millisecond\"}, {\"title\": \"Minify JavaScript\", \"display_value\": \"Est savings of 19\\u00a0KiB\", \"savings\": 20, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 17, \"unit\": \"millisecond\"}]",
       "_page_name": "Plant Protein Roti",
       "_sheet_name": "Plant Protein Roti",
       "_url": "https://www.goodmonk.in/products/plant-protein-for-rotis"
     },
-    "status_color": "red",
+    "status_color": "yellow",
     "metric_tiers": {
-      "score": "red",
+      "score": "yellow",
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "red"
+      "tbt": "yellow"
     },
-    "score_trend": 1,
+    "score_trend": 17,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,574\u00a0KiB",
-        "savings": 1200,
+        "display_value": "Est savings of 1,599\u00a0KiB",
+        "savings": 1550,
+        "unit": "millisecond"
+      },
+      {
+        "title": "Minify JavaScript",
+        "display_value": "Est savings of 19\u00a0KiB",
+        "savings": 20,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 21,
+        "savings": 17,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 952,
+    "total_runs": 953,
     "failed_runs": 339
   },
   {
