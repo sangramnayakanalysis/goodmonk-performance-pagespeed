@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:32:32+05:30",
+  "generated_at": "2026-12-04T21:06:21+05:30",
   "business_score": 20.2,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -11,14 +11,20 @@
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
-  "critical_issues_count": 4,
+  "critical_issues_count": 6,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 7,
+  "pages_slower_than_yesterday": 9,
   "most_common_issue": {
     "title": "Reduce unused JavaScript",
-    "page_count": 13
+    "page_count": 14
   },
   "top_slow_pages": [
+    {
+      "name": "H50+",
+      "score": 28,
+      "status_color": "red",
+      "top_issue_title": "Reduce unused JavaScript"
+    },
     {
       "name": "Milk Mix Vanilla",
       "score": 29,
@@ -38,15 +44,9 @@
       "top_issue_title": "Avoid multiple page redirects"
     },
     {
-      "name": "Berries",
-      "score": 38,
+      "name": "Fiber Fix",
+      "score": 37,
       "status_color": "red",
-      "top_issue_title": "Reduce unused JavaScript"
-    },
-    {
-      "name": "Mango",
-      "score": 40,
-      "status_color": "yellow",
       "top_issue_title": "Reduce unused JavaScript"
     }
   ],
@@ -2381,15 +2381,15 @@
       "date": "2026-12-04",
       "business_score": 20.2,
       "average_score": 39.17,
-      "critical_count": 4,
+      "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 45,
-        "Shop All": 56,
+        "Homepage": 63,
+        "Shop All": 45,
         "FNM": 45,
-        "H50+": 54,
-        "Fiber Fix": 47,
+        "H50+": 28,
+        "Fiber Fix": 37,
         "Plant Protein Roti": 50,
         "Berries": 38,
         "Orange": 44,
@@ -2565,15 +2565,15 @@
       "date": "2026-12-04",
       "business_score": 20.2,
       "average_score": 39.17,
-      "critical_count": 4,
+      "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 45,
-        "Shop All": 56,
+        "Homepage": 63,
+        "Shop All": 45,
         "FNM": 45,
-        "H50+": 54,
-        "Fiber Fix": 47,
+        "H50+": 28,
+        "Fiber Fix": 37,
         "Plant Protein Roti": 50,
         "Berries": 38,
         "Orange": 44,
