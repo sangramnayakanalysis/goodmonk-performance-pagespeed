@@ -5,18 +5,18 @@
     "url": "https://www.goodmonk.in/",
     "latest": {
       "Date": "2026-12-05",
-      "Time": "04:25:32",
-      "Performance Score": 47,
-      "Grade": "F",
-      "LCP": 25.55,
-      "Onload": 6.35,
-      "Fully Loaded": 8.33,
-      "TTFB": 0.01,
-      "CLS": 0,
-      "TBT": 0.42,
+      "Time": "09:30:23",
+      "Performance Score": 52,
+      "Grade": "D",
+      "LCP": 13.88,
+      "Onload": 3.04,
+      "Fully Loaded": 7.22,
+      "TTFB": 0.02,
+      "CLS": 0.013,
+      "TBT": 0.43,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2F&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,609\\u00a0KiB\", \"savings\": 11290, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 45\\u00a0KiB\", \"savings\": 450, \"unit\": \"millisecond\"}, {\"title\": \"Minify JavaScript\", \"display_value\": \"Est savings of 19\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 15, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,610\\u00a0KiB\", \"savings\": 1950, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 17, \"unit\": \"millisecond\"}]",
       "_page_name": "Homepage",
       "_sheet_name": "Homepage",
       "_url": "https://www.goodmonk.in/"
@@ -29,34 +29,22 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": 12,
+    "score_trend": 17,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,609\u00a0KiB",
-        "savings": 11290,
-        "unit": "millisecond"
-      },
-      {
-        "title": "Reduce unused CSS",
-        "display_value": "Est savings of 45\u00a0KiB",
-        "savings": 450,
-        "unit": "millisecond"
-      },
-      {
-        "title": "Minify JavaScript",
-        "display_value": "Est savings of 19\u00a0KiB",
-        "savings": 150,
+        "display_value": "Est savings of 1,610\u00a0KiB",
+        "savings": 1950,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 15,
+        "savings": 17,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 959,
+    "total_runs": 960,
     "failed_runs": 271
   },
   {
@@ -110,8 +98,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 962,
-    "failed_runs": 267
+    "total_runs": 963,
+    "failed_runs": 268
   },
   {
     "name": "FNM",
@@ -170,8 +158,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 956,
-    "failed_runs": 350
+    "total_runs": 957,
+    "failed_runs": 351
   },
   {
     "name": "H50+",
@@ -212,8 +200,8 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 951,
-    "failed_runs": 337
+    "total_runs": 952,
+    "failed_runs": 338
   },
   {
     "name": "Fiber Fix",
@@ -221,18 +209,18 @@
     "url": "https://www.goodmonk.in/products/fiber-fix",
     "latest": {
       "Date": "2026-12-05",
-      "Time": "04:25:22",
-      "Performance Score": 52,
-      "Grade": "D",
-      "LCP": 5.93,
-      "Onload": 1.53,
-      "Fully Loaded": 5.65,
+      "Time": "09:30:55",
+      "Performance Score": 42,
+      "Grade": "F",
+      "LCP": 19.13,
+      "Onload": 4.2,
+      "Fully Loaded": 9.69,
       "TTFB": 0.02,
-      "CLS": 0.258,
-      "TBT": 0.35,
+      "CLS": 0,
+      "TBT": 0.62,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,609\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 17, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,608\\u00a0KiB\", \"savings\": 1810, \"unit\": \"millisecond\"}, {\"title\": \"Minify JavaScript\", \"display_value\": \"Est savings of 19\\u00a0KiB\", \"savings\": 70, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 16, \"unit\": \"millisecond\"}]",
       "_page_name": "Fiber Fix",
       "_sheet_name": "FF",
       "_url": "https://www.goodmonk.in/products/fiber-fix"
@@ -241,26 +229,32 @@
     "metric_tiers": {
       "score": "yellow",
       "lcp": "red",
-      "cls": "red",
+      "cls": "green",
       "ttfb": "green",
-      "tbt": "yellow"
+      "tbt": "red"
     },
-    "score_trend": 18,
+    "score_trend": 8,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,609\u00a0KiB",
-        "savings": 150,
+        "display_value": "Est savings of 1,608\u00a0KiB",
+        "savings": 1810,
+        "unit": "millisecond"
+      },
+      {
+        "title": "Minify JavaScript",
+        "display_value": "Est savings of 19\u00a0KiB",
+        "savings": 70,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 17,
+        "savings": 16,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 957,
+    "total_runs": 958,
     "failed_runs": 306
   },
   {
@@ -269,18 +263,18 @@
     "url": "https://www.goodmonk.in/products/plant-protein-for-rotis",
     "latest": {
       "Date": "2026-12-05",
-      "Time": "04:26:02",
-      "Performance Score": 51,
-      "Grade": "D",
-      "LCP": 20.82,
-      "Onload": 4.03,
-      "Fully Loaded": 9.33,
+      "Time": "09:32:33",
+      "Performance Score": 48,
+      "Grade": "F",
+      "LCP": 21.28,
+      "Onload": 3.96,
+      "Fully Loaded": 15.11,
       "TTFB": 0.02,
       "CLS": 0,
-      "TBT": 0.33,
+      "TBT": 0.39,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fplant-protein-for-rotis&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,599\\u00a0KiB\", \"savings\": 1520, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 45\\u00a0KiB\", \"savings\": 160, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 18, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,599\\u00a0KiB\", \"savings\": 1810, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 20\\u00a0ms\", \"savings\": 20, \"unit\": \"millisecond\"}]",
       "_page_name": "Plant Protein Roti",
       "_sheet_name": "Plant Protein Roti",
       "_url": "https://www.goodmonk.in/products/plant-protein-for-rotis"
@@ -293,28 +287,22 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": -3,
+    "score_trend": -6,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
         "display_value": "Est savings of 1,599\u00a0KiB",
-        "savings": 1520,
-        "unit": "millisecond"
-      },
-      {
-        "title": "Reduce unused CSS",
-        "display_value": "Est savings of 45\u00a0KiB",
-        "savings": 160,
+        "savings": 1810,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
         "display_value": "Root document took 20\u00a0ms",
-        "savings": 18,
+        "savings": 20,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 955,
+    "total_runs": 956,
     "failed_runs": 340
   },
   {
