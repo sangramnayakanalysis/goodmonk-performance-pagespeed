@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:32:54+05:30",
+  "generated_at": "2026-12-06T02:42:25+05:30",
   "business_score": 20.2,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -11,9 +11,9 @@
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
-  "critical_issues_count": 4,
+  "critical_issues_count": 6,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 0,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Reduce unused JavaScript",
     "page_count": 15
@@ -22,6 +22,18 @@
     {
       "name": "FNM",
       "score": 37,
+      "status_color": "red",
+      "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "H50+",
+      "score": 37,
+      "status_color": "red",
+      "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "Plant Protein Roti",
+      "score": 38,
       "status_color": "red",
       "top_issue_title": "Reduce unused JavaScript"
     },
@@ -35,18 +47,6 @@
       "name": "Pineapple",
       "score": 38,
       "status_color": "red",
-      "top_issue_title": "Reduce unused JavaScript"
-    },
-    {
-      "name": "Weight Management",
-      "score": 38,
-      "status_color": "red",
-      "top_issue_title": "Reduce unused JavaScript"
-    },
-    {
-      "name": "Plant Protein Roti",
-      "score": 42,
-      "status_color": "yellow",
       "top_issue_title": "Reduce unused JavaScript"
     }
   ],
@@ -2380,17 +2380,17 @@
     {
       "date": "2026-12-06",
       "business_score": 20.2,
-      "average_score": 39.21,
-      "critical_count": 4,
+      "average_score": 39.22,
+      "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 54,
-        "Shop All": 64,
+        "Homepage": 66,
+        "Shop All": 63,
         "FNM": 37,
-        "H50+": 43,
+        "H50+": 37,
         "Fiber Fix": 57,
-        "Plant Protein Roti": 42,
+        "Plant Protein Roti": 38,
         "Berries": 38,
         "Orange": 54,
         "Pineapple": 38,
@@ -2564,17 +2564,17 @@
     {
       "date": "2026-12-06",
       "business_score": 20.2,
-      "average_score": 39.21,
-      "critical_count": 4,
+      "average_score": 39.22,
+      "critical_count": 6,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 54,
-        "Shop All": 64,
+        "Homepage": 66,
+        "Shop All": 63,
         "FNM": 37,
-        "H50+": 43,
+        "H50+": 37,
         "Fiber Fix": 57,
-        "Plant Protein Roti": 42,
+        "Plant Protein Roti": 38,
         "Berries": 38,
         "Orange": 54,
         "Pineapple": 38,
