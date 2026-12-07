@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:14:16+05:30",
+  "generated_at": "2026-12-07T06:19:23+05:30",
   "business_score": 20.2,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -12,7 +12,7 @@
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
   "critical_issues_count": 4,
-  "checkout_failures_today": 1,
+  "checkout_failures_today": 2,
   "pages_slower_than_yesterday": 0,
   "most_common_issue": {
     "title": "Reduce unused JavaScript",
@@ -52,6 +52,11 @@
   ],
   "top_failed_journeys": [
     {
+      "run_id": "961a9ff7",
+      "finished_at": "2026-12-07T06:19:21+05:30",
+      "failed_step": "Images Loaded"
+    },
+    {
       "run_id": "531e7ef6",
       "finished_at": "2026-12-07T00:20:05+05:30",
       "failed_step": "Images Loaded"
@@ -69,11 +74,6 @@
     {
       "run_id": "a23455f4",
       "finished_at": "2026-12-06T02:32:54+05:30",
-      "failed_step": "Images Loaded"
-    },
-    {
-      "run_id": "5e128031",
-      "finished_at": "2026-12-05T18:18:32+05:30",
       "failed_step": "Images Loaded"
     }
   ],
@@ -2396,7 +2396,7 @@
       "average_score": 39.27,
       "critical_count": 4,
       "journey_success_pct": 0.0,
-      "checkout_failures_today": 1,
+      "checkout_failures_today": 2,
       "page_scores": {
         "Homepage": 63,
         "Shop All": 60,
@@ -2580,7 +2580,7 @@
       "average_score": 39.27,
       "critical_count": 4,
       "journey_success_pct": 0.0,
-      "checkout_failures_today": 1,
+      "checkout_failures_today": 2,
       "page_scores": {
         "Homepage": 63,
         "Shop All": 60,
