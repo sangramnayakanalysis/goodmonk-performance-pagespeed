@@ -1,30 +1,24 @@
 {
-  "generated_at": "2026-12-09T10:30:56+05:30",
-  "business_score": 38.3,
-  "business_score_color": "red",
-  "business_score_label": "Critical",
+  "generated_at": "2026-12-09T12:54:13+05:30",
+  "business_score": 41.8,
+  "business_score_color": "yellow",
+  "business_score_label": "Needs Attention",
   "components": {
-    "performance": 39.4,
+    "performance": 39.5,
     "journey": 0.0,
-    "alerts": 90.0,
-    "availability": 45.0
+    "alerts": 95.0,
+    "availability": 70.0
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 2,
-  "pages_slower_than_yesterday": 5,
+  "pages_slower_than_yesterday": 4,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 14
   },
   "top_slow_pages": [
-    {
-      "name": "FNM",
-      "score": 55,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
     {
       "name": "Milk Mix Vanilla",
       "score": 56,
@@ -48,6 +42,12 @@
       "score": 61,
       "status_color": "green",
       "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "Weight Management",
+      "score": 61,
+      "status_color": "green",
+      "top_issue_title": "Avoid multiple page redirects"
     }
   ],
   "top_failed_journeys": [
@@ -2392,18 +2392,18 @@
     },
     {
       "date": "2026-12-09",
-      "business_score": 38.3,
-      "average_score": 39.44,
+      "business_score": 41.8,
+      "average_score": 39.48,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 2,
       "page_scores": {
-        "Homepage": 70,
-        "Shop All": 78,
-        "FNM": 55,
-        "H50+": 69,
-        "Fiber Fix": 67,
-        "Plant Protein Roti": 63,
+        "Homepage": 73,
+        "Shop All": 77,
+        "FNM": 71,
+        "H50+": 72,
+        "Fiber Fix": 71,
+        "Plant Protein Roti": 78,
         "Berries": 60,
         "Orange": 68,
         "Pineapple": 61,
@@ -2576,18 +2576,18 @@
     },
     {
       "date": "2026-12-09",
-      "business_score": 38.3,
-      "average_score": 39.44,
+      "business_score": 41.8,
+      "average_score": 39.48,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 2,
       "page_scores": {
-        "Homepage": 70,
-        "Shop All": 78,
-        "FNM": 55,
-        "H50+": 69,
-        "Fiber Fix": 67,
-        "Plant Protein Roti": 63,
+        "Homepage": 73,
+        "Shop All": 77,
+        "FNM": 71,
+        "H50+": 72,
+        "Fiber Fix": 71,
+        "Plant Protein Roti": 78,
         "Berries": 60,
         "Orange": 68,
         "Pineapple": 61,
