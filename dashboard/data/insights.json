@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T21:18:28+05:30",
-  "business_score": 37.4,
+  "generated_at": "2026-12-12T03:08:16+05:30",
+  "business_score": 39.9,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
-    "performance": 39.6,
+    "performance": 39.7,
     "journey": 0.0,
     "alerts": 85.0,
-    "availability": 45.0
+    "availability": 70.0
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 2,
-  "pages_slower_than_yesterday": 8,
+  "pages_slower_than_yesterday": 2,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
@@ -38,14 +38,14 @@
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Fiber Fix",
+      "name": "Assorted",
       "score": 61,
       "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Assorted",
-      "score": 61,
+      "name": "Shop All",
+      "score": 62,
       "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     }
@@ -78,32 +78,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-09-13",
-      "business_score": 19.2,
-      "average_score": 36.74,
-      "critical_count": 6,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 8,
-      "page_scores": {
-        "Homepage": 59,
-        "Shop All": 51,
-        "FNM": 66,
-        "H50+": 42,
-        "Fiber Fix": 35,
-        "Plant Protein Roti": 47,
-        "Berries": 38,
-        "Orange": 48,
-        "Pineapple": 31,
-        "Mango": 61,
-        "Assorted": 34,
-        "Milk Mix Strawberry": 47,
-        "Milk Mix Vanilla": 52,
-        "Milk Mix Chocolate": 50,
-        "Slimbiotics": 15,
-        "Weight Management": 39
-      }
-    },
     {
       "date": "2026-09-14",
       "business_score": 19.2,
@@ -2415,35 +2389,35 @@
         "Slimbiotics": 47,
         "Weight Management": 56
       }
+    },
+    {
+      "date": "2026-12-12",
+      "business_score": 39.9,
+      "average_score": 39.68,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 2,
+      "page_scores": {
+        "Homepage": 82,
+        "Shop All": 62,
+        "FNM": 69,
+        "H50+": 77,
+        "Fiber Fix": 67,
+        "Plant Protein Roti": 63,
+        "Berries": 77,
+        "Orange": 80,
+        "Pineapple": 59,
+        "Mango": 64,
+        "Assorted": 61,
+        "Milk Mix Strawberry": 73,
+        "Milk Mix Vanilla": 71,
+        "Milk Mix Chocolate": 63,
+        "Slimbiotics": 47,
+        "Weight Management": 56
+      }
     }
   ],
   "weekly_trend": [
-    {
-      "date": "2026-12-05",
-      "business_score": 20.2,
-      "average_score": 39.21,
-      "critical_count": 4,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 3,
-      "page_scores": {
-        "Homepage": 54,
-        "Shop All": 64,
-        "FNM": 37,
-        "H50+": 43,
-        "Fiber Fix": 57,
-        "Plant Protein Roti": 42,
-        "Berries": 38,
-        "Orange": 54,
-        "Pineapple": 38,
-        "Mango": 48,
-        "Assorted": 45,
-        "Milk Mix Strawberry": 55,
-        "Milk Mix Vanilla": 46,
-        "Milk Mix Chocolate": 44,
-        "Slimbiotics": 50,
-        "Weight Management": 38
-      }
-    },
     {
       "date": "2026-12-06",
       "business_score": 20.2,
@@ -2588,6 +2562,32 @@
         "H50+": 68,
         "Fiber Fix": 61,
         "Plant Protein Roti": 68,
+        "Berries": 77,
+        "Orange": 80,
+        "Pineapple": 59,
+        "Mango": 64,
+        "Assorted": 61,
+        "Milk Mix Strawberry": 73,
+        "Milk Mix Vanilla": 71,
+        "Milk Mix Chocolate": 63,
+        "Slimbiotics": 47,
+        "Weight Management": 56
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "business_score": 39.9,
+      "average_score": 39.68,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 2,
+      "page_scores": {
+        "Homepage": 82,
+        "Shop All": 62,
+        "FNM": 69,
+        "H50+": 77,
+        "Fiber Fix": 67,
+        "Plant Protein Roti": 63,
         "Berries": 77,
         "Orange": 80,
         "Pineapple": 59,
