@@ -1,30 +1,24 @@
 {
-  "generated_at": "2026-12-13T05:03:10+05:30",
-  "business_score": 38.9,
+  "generated_at": "2026-12-13T09:06:48+05:30",
+  "business_score": 36.4,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
     "performance": 39.8,
     "journey": 0.0,
     "alerts": 80.0,
-    "availability": 70.0
+    "availability": 45.0
   },
   "overall_website_health": "Critical",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 0,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Initial server response time was short",
-    "page_count": 13
+    "page_count": 14
   },
   "top_slow_pages": [
-    {
-      "name": "Fiber Fix",
-      "score": 40,
-      "status_color": "yellow",
-      "top_issue_title": "Reduce unused JavaScript"
-    },
     {
       "name": "Pineapple",
       "score": 47,
@@ -40,6 +34,12 @@
     {
       "name": "Assorted",
       "score": 54,
+      "status_color": "yellow",
+      "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "FNM",
+      "score": 57,
       "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
     },
@@ -2392,18 +2392,18 @@
     },
     {
       "date": "2026-12-13",
-      "business_score": 38.9,
-      "average_score": 39.76,
+      "business_score": 36.4,
+      "average_score": 39.78,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 83,
-        "Shop All": 83,
-        "FNM": 80,
+        "Homepage": 66,
+        "Shop All": 67,
+        "FNM": 57,
         "H50+": 61,
-        "Fiber Fix": 40,
-        "Plant Protein Roti": 66,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 68,
         "Berries": 50,
         "Orange": 72,
         "Pineapple": 47,
@@ -2576,18 +2576,18 @@
     },
     {
       "date": "2026-12-13",
-      "business_score": 38.9,
-      "average_score": 39.76,
+      "business_score": 36.4,
+      "average_score": 39.78,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 83,
-        "Shop All": 83,
-        "FNM": 80,
+        "Homepage": 66,
+        "Shop All": 67,
+        "FNM": 57,
         "H50+": 61,
-        "Fiber Fix": 40,
-        "Plant Protein Roti": 66,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 68,
         "Berries": 50,
         "Orange": 72,
         "Pineapple": 47,
