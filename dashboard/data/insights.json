@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:55:54+05:30",
-  "business_score": 36.4,
+  "generated_at": "2026-12-14T14:36:43+05:30",
+  "business_score": 36.5,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
@@ -13,39 +13,39 @@
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 1,
+  "pages_slower_than_yesterday": 5,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
   },
   "top_slow_pages": [
     {
-      "name": "Weight Management",
-      "score": 49,
+      "name": "Mango",
+      "score": 52,
       "status_color": "yellow",
-      "top_issue_title": "Avoid multiple page redirects"
+      "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "Orange",
+      "score": 56,
+      "status_color": "yellow",
+      "top_issue_title": "Initial server response time was short"
     },
     {
       "name": "Slimbiotics",
-      "score": 52,
+      "score": 56,
       "status_color": "yellow",
       "top_issue_title": "Reduce unused JavaScript"
     },
     {
-      "name": "Assorted",
-      "score": 54,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
       "name": "Pineapple",
-      "score": 59,
+      "score": 58,
       "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Fiber Fix",
-      "score": 62,
+      "name": "Berries",
+      "score": 61,
       "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     }
@@ -2392,8 +2392,8 @@
     },
     {
       "date": "2026-12-14",
-      "business_score": 36.4,
-      "average_score": 39.86,
+      "business_score": 36.5,
+      "average_score": 39.9,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
@@ -2404,16 +2404,16 @@
         "H50+": 72,
         "Fiber Fix": 62,
         "Plant Protein Roti": 68,
-        "Berries": 74,
-        "Orange": 84,
-        "Pineapple": 59,
-        "Mango": 63,
-        "Assorted": 54,
+        "Berries": 61,
+        "Orange": 56,
+        "Pineapple": 58,
+        "Mango": 52,
+        "Assorted": 79,
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 71,
-        "Milk Mix Chocolate": 62,
-        "Slimbiotics": 52,
-        "Weight Management": 49
+        "Milk Mix Chocolate": 66,
+        "Slimbiotics": 56,
+        "Weight Management": 88
       }
     }
   ],
@@ -2576,8 +2576,8 @@
     },
     {
       "date": "2026-12-14",
-      "business_score": 36.4,
-      "average_score": 39.86,
+      "business_score": 36.5,
+      "average_score": 39.9,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
@@ -2588,16 +2588,16 @@
         "H50+": 72,
         "Fiber Fix": 62,
         "Plant Protein Roti": 68,
-        "Berries": 74,
-        "Orange": 84,
-        "Pineapple": 59,
-        "Mango": 63,
-        "Assorted": 54,
+        "Berries": 61,
+        "Orange": 56,
+        "Pineapple": 58,
+        "Mango": 52,
+        "Assorted": 79,
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 71,
-        "Milk Mix Chocolate": 62,
-        "Slimbiotics": 52,
-        "Weight Management": 49
+        "Milk Mix Chocolate": 66,
+        "Slimbiotics": 56,
+        "Weight Management": 88
       }
     }
   ]
