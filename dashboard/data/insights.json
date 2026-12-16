@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:17:38+05:30",
+  "generated_at": "2026-12-16T12:14:26+05:30",
   "business_score": 35.5,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -52,6 +52,11 @@
   ],
   "top_failed_journeys": [
     {
+      "run_id": "01e682ac",
+      "finished_at": "2026-12-16T12:14:25+05:30",
+      "failed_step": "Images Loaded"
+    },
+    {
       "run_id": "72ad6f1a",
       "finished_at": "2026-12-15T18:55:03+05:30",
       "failed_step": "Images Loaded"
@@ -69,11 +74,6 @@
     {
       "run_id": "221d0f97",
       "finished_at": "2026-12-13T15:48:17+05:30",
-      "failed_step": "Images Loaded"
-    },
-    {
-      "run_id": "c9a6eb1a",
-      "finished_at": "2026-12-13T05:03:09+05:30",
       "failed_step": "Images Loaded"
     }
   ],
