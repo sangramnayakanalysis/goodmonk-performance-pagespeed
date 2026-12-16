@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:34:34+05:30",
+  "generated_at": "2026-12-16T07:17:38+05:30",
   "business_score": 35.5,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -13,7 +13,7 @@
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 8,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
@@ -78,32 +78,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-09-17",
-      "business_score": 19.2,
-      "average_score": 36.8,
-      "critical_count": 9,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 7,
-      "page_scores": {
-        "Homepage": 34,
-        "Shop All": 40,
-        "FNM": 29,
-        "H50+": 52,
-        "Fiber Fix": 51,
-        "Plant Protein Roti": 55,
-        "Berries": 32,
-        "Orange": 46,
-        "Pineapple": 26,
-        "Mango": 31,
-        "Assorted": 47,
-        "Milk Mix Strawberry": 25,
-        "Milk Mix Vanilla": 17,
-        "Milk Mix Chocolate": 28,
-        "Slimbiotics": 47,
-        "Weight Management": 29
-      }
-    },
     {
       "date": "2026-09-18",
       "business_score": 19.2,
@@ -2415,35 +2389,35 @@
         "Slimbiotics": 58,
         "Weight Management": 52
       }
+    },
+    {
+      "date": "2026-12-16",
+      "business_score": 35.5,
+      "average_score": 39.99,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
+      "page_scores": {
+        "Homepage": 71,
+        "Shop All": 64,
+        "FNM": 61,
+        "H50+": 60,
+        "Fiber Fix": 63,
+        "Plant Protein Roti": 67,
+        "Berries": 61,
+        "Orange": 56,
+        "Pineapple": 58,
+        "Mango": 80,
+        "Assorted": 84,
+        "Milk Mix Strawberry": 62,
+        "Milk Mix Vanilla": 54,
+        "Milk Mix Chocolate": 65,
+        "Slimbiotics": 58,
+        "Weight Management": 52
+      }
     }
   ],
   "weekly_trend": [
-    {
-      "date": "2026-12-09",
-      "business_score": 41.8,
-      "average_score": 39.48,
-      "critical_count": 0,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 3,
-      "page_scores": {
-        "Homepage": 73,
-        "Shop All": 77,
-        "FNM": 71,
-        "H50+": 72,
-        "Fiber Fix": 71,
-        "Plant Protein Roti": 78,
-        "Berries": 60,
-        "Orange": 68,
-        "Pineapple": 61,
-        "Mango": 64,
-        "Assorted": 60,
-        "Milk Mix Strawberry": 73,
-        "Milk Mix Vanilla": 56,
-        "Milk Mix Chocolate": 67,
-        "Slimbiotics": 73,
-        "Weight Management": 61
-      }
-    },
     {
       "date": "2026-12-10",
       "business_score": 39.3,
@@ -2588,6 +2562,32 @@
         "H50+": 65,
         "Fiber Fix": 63,
         "Plant Protein Roti": 71,
+        "Berries": 61,
+        "Orange": 56,
+        "Pineapple": 58,
+        "Mango": 80,
+        "Assorted": 84,
+        "Milk Mix Strawberry": 62,
+        "Milk Mix Vanilla": 54,
+        "Milk Mix Chocolate": 65,
+        "Slimbiotics": 58,
+        "Weight Management": 52
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "business_score": 35.5,
+      "average_score": 39.99,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
+      "page_scores": {
+        "Homepage": 71,
+        "Shop All": 64,
+        "FNM": 61,
+        "H50+": 60,
+        "Fiber Fix": 63,
+        "Plant Protein Roti": 67,
         "Berries": 61,
         "Orange": 56,
         "Pineapple": 58,
