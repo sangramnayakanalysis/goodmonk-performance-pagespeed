@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:30:32+05:30",
+  "generated_at": "2026-12-20T21:29:02+05:30",
   "business_score": 30.8,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -12,7 +12,7 @@
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
-  "checkout_failures_today": 5,
+  "checkout_failures_today": 6,
   "pages_slower_than_yesterday": 10,
   "most_common_issue": {
     "title": "Initial server response time was short",
@@ -52,6 +52,11 @@
   ],
   "top_failed_journeys": [
     {
+      "run_id": "18ddbe96",
+      "finished_at": "2026-12-20T21:29:01+05:30",
+      "failed_step": "Images Loaded"
+    },
+    {
       "run_id": "67cb86e0",
       "finished_at": "2026-12-20T16:31:15+05:30",
       "failed_step": "Images Loaded"
@@ -69,11 +74,6 @@
     {
       "run_id": "0a4b776f",
       "finished_at": "2026-12-20T03:22:34+05:30",
-      "failed_step": "Images Loaded"
-    },
-    {
-      "run_id": "ab13958a",
-      "finished_at": "2026-12-20T00:29:50+05:30",
       "failed_step": "Images Loaded"
     }
   ],
@@ -2396,7 +2396,7 @@
       "average_score": 40.69,
       "critical_count": 0,
       "journey_success_pct": 0.0,
-      "checkout_failures_today": 5,
+      "checkout_failures_today": 6,
       "page_scores": {
         "Homepage": 58,
         "Shop All": 66,
@@ -2580,7 +2580,7 @@
       "average_score": 40.69,
       "critical_count": 0,
       "journey_success_pct": 0.0,
-      "checkout_failures_today": 5,
+      "checkout_failures_today": 6,
       "page_scores": {
         "Homepage": 58,
         "Shop All": 66,
