@@ -5,18 +5,18 @@
     "url": "https://www.goodmonk.in/",
     "latest": {
       "Date": "2026-12-23",
-      "Time": "13:34:46",
-      "Performance Score": 80,
-      "Grade": "B",
-      "LCP": 3.23,
-      "Onload": 1.37,
-      "Fully Loaded": 4.6,
-      "TTFB": 0.27,
-      "CLS": 0.009,
-      "TBT": 0.39,
+      "Time": "21:38:26",
+      "Performance Score": 62,
+      "Grade": "D",
+      "LCP": 4.65,
+      "Onload": 1.53,
+      "Fully Loaded": 5.64,
+      "TTFB": 0.17,
+      "CLS": 0,
+      "TBT": 0.66,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2F&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 270\\u00a0ms\", \"savings\": 274, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 170\\u00a0ms\", \"savings\": 171, \"unit\": \"millisecond\"}]",
       "_page_name": "Homepage",
       "_sheet_name": "Homepage",
       "_url": "https://www.goodmonk.in/"
@@ -24,21 +24,21 @@
     "status_color": "green",
     "metric_tiers": {
       "score": "green",
-      "lcp": "yellow",
+      "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "yellow"
+      "tbt": "red"
     },
-    "score_trend": 13,
+    "score_trend": -5,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 270\u00a0ms",
-        "savings": 274,
+        "display_value": "Root document took 170\u00a0ms",
+        "savings": 171,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 1012,
+    "total_runs": 1013,
     "failed_runs": 273
   },
   {
@@ -47,63 +47,21 @@
     "url": "https://www.goodmonk.in/collections/all",
     "latest": {
       "Date": "2026-12-23",
-      "Time": "13:34:20",
-      "Performance Score": 68,
-      "Grade": "D",
-      "LCP": 3.68,
+      "Time": "21:38:25",
+      "Performance Score": 75,
+      "Grade": "C",
+      "LCP": 4.58,
       "Onload": 1.37,
-      "Fully Loaded": 5.42,
-      "TTFB": 0.3,
-      "CLS": 0,
-      "TBT": 0.68,
+      "Fully Loaded": 5.11,
+      "TTFB": 0.46,
+      "CLS": 0.004,
+      "TBT": 0.25,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 300\\u00a0ms\", \"savings\": 299, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 460\\u00a0ms\", \"savings\": 460, \"unit\": \"millisecond\"}]",
       "_page_name": "Shop All",
       "_sheet_name": "Shop_All",
       "_url": "https://www.goodmonk.in/collections/all"
-    },
-    "status_color": "green",
-    "metric_tiers": {
-      "score": "green",
-      "lcp": "yellow",
-      "cls": "green",
-      "ttfb": "green",
-      "tbt": "red"
-    },
-    "score_trend": 9,
-    "top_opportunities": [
-      {
-        "title": "Initial server response time was short",
-        "display_value": "Root document took 300\u00a0ms",
-        "savings": 299,
-        "unit": "millisecond"
-      }
-    ],
-    "total_runs": 1015,
-    "failed_runs": 269
-  },
-  {
-    "name": "FNM",
-    "sheet_name": "FNM",
-    "url": "https://www.goodmonk.in/products/good-monk",
-    "latest": {
-      "Date": "2026-12-23",
-      "Time": "13:35:28",
-      "Performance Score": 62,
-      "Grade": "D",
-      "LCP": 4.8,
-      "Onload": 1.52,
-      "Fully Loaded": 6.9,
-      "TTFB": 0.21,
-      "CLS": 0,
-      "TBT": 0.52,
-      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&form_factor=mobile",
-      "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 210\\u00a0ms\", \"savings\": 209, \"unit\": \"millisecond\"}]",
-      "_page_name": "FNM",
-      "_sheet_name": "FNM",
-      "_url": "https://www.goodmonk.in/products/good-monk"
     },
     "status_color": "green",
     "metric_tiers": {
@@ -113,16 +71,58 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": -4,
+    "score_trend": 16,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 210\u00a0ms",
-        "savings": 209,
+        "display_value": "Root document took 460\u00a0ms",
+        "savings": 460,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 1009,
+    "total_runs": 1016,
+    "failed_runs": 269
+  },
+  {
+    "name": "FNM",
+    "sheet_name": "FNM",
+    "url": "https://www.goodmonk.in/products/good-monk",
+    "latest": {
+      "Date": "2026-12-23",
+      "Time": "21:39:04",
+      "Performance Score": 55,
+      "Grade": "D",
+      "LCP": 5.48,
+      "Onload": 1.53,
+      "Fully Loaded": 4.96,
+      "TTFB": 0.2,
+      "CLS": 0.004,
+      "TBT": 0.94,
+      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&form_factor=mobile",
+      "Status": "OK",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 200\\u00a0ms\", \"savings\": 201, \"unit\": \"millisecond\"}]",
+      "_page_name": "FNM",
+      "_sheet_name": "FNM",
+      "_url": "https://www.goodmonk.in/products/good-monk"
+    },
+    "status_color": "yellow",
+    "metric_tiers": {
+      "score": "yellow",
+      "lcp": "red",
+      "cls": "green",
+      "ttfb": "green",
+      "tbt": "red"
+    },
+    "score_trend": -11,
+    "top_opportunities": [
+      {
+        "title": "Initial server response time was short",
+        "display_value": "Root document took 200\u00a0ms",
+        "savings": 201,
+        "unit": "millisecond"
+      }
+    ],
+    "total_runs": 1010,
     "failed_runs": 369
   },
   {
@@ -131,18 +131,18 @@
     "url": "https://www.goodmonk.in/products/good-monk-50-nutrition-mix",
     "latest": {
       "Date": "2026-12-23",
-      "Time": "07:23:54",
+      "Time": "21:38:27",
       "Performance Score": 65,
       "Grade": "D",
-      "LCP": 4.65,
+      "LCP": 5.03,
       "Onload": 1.51,
-      "Fully Loaded": 5.55,
-      "TTFB": 0.33,
+      "Fully Loaded": 6.74,
+      "TTFB": 0.47,
       "CLS": 0,
-      "TBT": 0.53,
+      "TBT": 0.41,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 330\\u00a0ms\", \"savings\": 327, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 470\\u00a0ms\", \"savings\": 473, \"unit\": \"millisecond\"}]",
       "_page_name": "H50+",
       "_sheet_name": "H50+",
       "_url": "https://www.goodmonk.in/products/good-monk-50-nutrition-mix"
@@ -159,12 +159,12 @@
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 330\u00a0ms",
-        "savings": 327,
+        "display_value": "Root document took 470\u00a0ms",
+        "savings": 473,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 1004,
+    "total_runs": 1005,
     "failed_runs": 350
   },
   {
@@ -173,18 +173,18 @@
     "url": "https://www.goodmonk.in/products/fiber-fix",
     "latest": {
       "Date": "2026-12-23",
-      "Time": "13:34:39",
-      "Performance Score": 65,
+      "Time": "21:38:51",
+      "Performance Score": 64,
       "Grade": "D",
-      "LCP": 4.73,
-      "Onload": 1.52,
-      "Fully Loaded": 5.63,
-      "TTFB": 0.24,
-      "CLS": 0,
-      "TBT": 0.49,
+      "LCP": 4.8,
+      "Onload": 1.53,
+      "Fully Loaded": 6.26,
+      "TTFB": 0.36,
+      "CLS": 0.004,
+      "TBT": 0.48,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 250\\u00a0ms\", \"savings\": 245, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 360\\u00a0ms\", \"savings\": 356, \"unit\": \"millisecond\"}]",
       "_page_name": "Fiber Fix",
       "_sheet_name": "FF",
       "_url": "https://www.goodmonk.in/products/fiber-fix"
@@ -197,16 +197,16 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": 9,
+    "score_trend": 8,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 250\u00a0ms",
-        "savings": 245,
+        "display_value": "Root document took 360\u00a0ms",
+        "savings": 356,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 1010,
+    "total_runs": 1011,
     "failed_runs": 313
   },
   {
@@ -215,40 +215,40 @@
     "url": "https://www.goodmonk.in/products/plant-protein-for-rotis",
     "latest": {
       "Date": "2026-12-23",
-      "Time": "13:35:37",
-      "Performance Score": 59,
+      "Time": "21:39:23",
+      "Performance Score": 66,
       "Grade": "D",
-      "LCP": 4.5,
-      "Onload": 1.52,
-      "Fully Loaded": 5.25,
-      "TTFB": 0.16,
+      "LCP": 4.73,
+      "Onload": 1.51,
+      "Fully Loaded": 6.35,
+      "TTFB": 0.47,
       "CLS": 0,
-      "TBT": 0.9,
+      "TBT": 0.43,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fplant-protein-for-rotis&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 160\\u00a0ms\", \"savings\": 161, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 470\\u00a0ms\", \"savings\": 474, \"unit\": \"millisecond\"}]",
       "_page_name": "Plant Protein Roti",
       "_sheet_name": "Plant Protein Roti",
       "_url": "https://www.goodmonk.in/products/plant-protein-for-rotis"
     },
-    "status_color": "yellow",
+    "status_color": "green",
     "metric_tiers": {
-      "score": "yellow",
+      "score": "green",
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "red"
+      "tbt": "yellow"
     },
-    "score_trend": -6,
+    "score_trend": 1,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 160\u00a0ms",
-        "savings": 161,
+        "display_value": "Root document took 470\u00a0ms",
+        "savings": 474,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 1008,
+    "total_runs": 1009,
     "failed_runs": 355
   },
   {
