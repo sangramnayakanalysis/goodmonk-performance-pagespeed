@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-24T14:52:36+05:30",
-  "business_score": 34.5,
-  "business_score_color": "red",
-  "business_score_label": "Critical",
+  "generated_at": "2026-12-24T15:11:51+05:30",
+  "business_score": 40.0,
+  "business_score_color": "yellow",
+  "business_score_label": "Needs Attention",
   "components": {
     "performance": 41.2,
     "journey": 0.0,
-    "alerts": 55.0,
-    "availability": 70.0
+    "alerts": 95.0,
+    "availability": 45.0
   },
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 3,
-  "pages_slower_than_yesterday": 10,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Initial server response time was short",
-    "page_count": 14
+    "page_count": 3
   },
   "top_slow_pages": [
     {
-      "name": "Weight Management",
-      "score": 49,
+      "name": "Homepage",
+      "score": 50,
       "status_color": "yellow",
-      "top_issue_title": "Reduce unused JavaScript"
+      "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "FNM",
+      "score": 62,
+      "status_color": "green",
+      "top_issue_title": "Reduce initial server response time"
+    },
+    {
+      "name": "Fiber Fix",
+      "score": 62,
+      "status_color": "green",
+      "top_issue_title": "Initial server response time was short"
     },
     {
       "name": "Shop All",
-      "score": 55,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
+      "score": 67,
+      "status_color": "green",
+      "top_issue_title": "Reduce initial server response time"
     },
     {
-      "name": "Pineapple",
-      "score": 55,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
-      "name": "Milk Mix Vanilla",
-      "score": 55,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
-      "name": "Plant Protein Roti",
-      "score": 56,
-      "status_color": "yellow",
+      "name": "H50+",
+      "score": 80,
+      "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     }
   ],
@@ -2392,28 +2392,17 @@
     },
     {
       "date": "2026-12-24",
-      "business_score": 34.5,
-      "average_score": 41.2,
+      "business_score": 40.0,
+      "average_score": 41.18,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 57,
-        "Shop All": 55,
-        "FNM": 79,
-        "H50+": 64,
-        "Fiber Fix": 62,
-        "Plant Protein Roti": 56,
-        "Berries": 59,
-        "Orange": 59,
-        "Pineapple": 55,
-        "Mango": 61,
-        "Assorted": 56,
-        "Milk Mix Strawberry": 69,
-        "Milk Mix Vanilla": 55,
-        "Milk Mix Chocolate": 82,
-        "Slimbiotics": 61,
-        "Weight Management": 49
+        "Homepage": 50,
+        "Shop All": 67,
+        "FNM": 62,
+        "H50+": 80,
+        "Fiber Fix": 62
       }
     }
   ],
@@ -2576,28 +2565,17 @@
     },
     {
       "date": "2026-12-24",
-      "business_score": 34.5,
-      "average_score": 41.2,
+      "business_score": 40.0,
+      "average_score": 41.18,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 57,
-        "Shop All": 55,
-        "FNM": 79,
-        "H50+": 64,
-        "Fiber Fix": 62,
-        "Plant Protein Roti": 56,
-        "Berries": 59,
-        "Orange": 59,
-        "Pineapple": 55,
-        "Mango": 61,
-        "Assorted": 56,
-        "Milk Mix Strawberry": 69,
-        "Milk Mix Vanilla": 55,
-        "Milk Mix Chocolate": 82,
-        "Slimbiotics": 61,
-        "Weight Management": 49
+        "Homepage": 50,
+        "Shop All": 67,
+        "FNM": 62,
+        "H50+": 80,
+        "Fiber Fix": 62
       }
     }
   ]
