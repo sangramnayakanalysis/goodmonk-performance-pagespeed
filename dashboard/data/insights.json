@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:14:42+05:30",
+  "generated_at": "2026-12-27T00:04:06+05:30",
   "business_score": 37.6,
   "business_score_color": "red",
   "business_score_label": "Critical",
@@ -12,8 +12,8 @@
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
-  "checkout_failures_today": 4,
-  "pages_slower_than_yesterday": 10,
+  "checkout_failures_today": 1,
+  "pages_slower_than_yesterday": 0,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
@@ -52,6 +52,11 @@
   ],
   "top_failed_journeys": [
     {
+      "run_id": "ce94ae0a",
+      "finished_at": "2026-12-27T00:04:06+05:30",
+      "failed_step": "Images Loaded"
+    },
+    {
       "run_id": "8a430246",
       "finished_at": "2026-12-26T19:25:00+05:30",
       "failed_step": "Images Loaded"
@@ -70,40 +75,9 @@
       "run_id": "269ffeeb",
       "finished_at": "2026-12-26T02:31:31+05:30",
       "failed_step": "Images Loaded"
-    },
-    {
-      "run_id": "a61a7764",
-      "finished_at": "2026-12-25T21:24:36+05:30",
-      "failed_step": "Images Loaded"
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-09-28",
-      "business_score": 19.4,
-      "average_score": 37.16,
-      "critical_count": 7,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 5,
-      "page_scores": {
-        "Homepage": 49,
-        "Shop All": 47,
-        "FNM": 56,
-        "H50+": 13,
-        "Fiber Fix": 32,
-        "Plant Protein Roti": 27,
-        "Berries": 55,
-        "Orange": 53,
-        "Pineapple": 34,
-        "Mango": 50,
-        "Assorted": 37,
-        "Milk Mix Strawberry": 54,
-        "Milk Mix Vanilla": 51,
-        "Milk Mix Chocolate": 35,
-        "Slimbiotics": 45,
-        "Weight Management": 18
-      }
-    },
     {
       "date": "2026-09-29",
       "business_score": 19.4,
@@ -2403,35 +2377,35 @@
         "Slimbiotics": 46,
         "Weight Management": 56
       }
+    },
+    {
+      "date": "2026-12-27",
+      "business_score": 37.6,
+      "average_score": 41.51,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
+      "page_scores": {
+        "Homepage": 79,
+        "Shop All": 70,
+        "FNM": 63,
+        "H50+": 61,
+        "Fiber Fix": 78,
+        "Plant Protein Roti": 61,
+        "Berries": 50,
+        "Orange": 58,
+        "Pineapple": 61,
+        "Mango": 53,
+        "Assorted": 44,
+        "Milk Mix Strawberry": 64,
+        "Milk Mix Vanilla": 63,
+        "Milk Mix Chocolate": 62,
+        "Slimbiotics": 46,
+        "Weight Management": 56
+      }
     }
   ],
   "weekly_trend": [
-    {
-      "date": "2026-12-20",
-      "business_score": 30.8,
-      "average_score": 40.69,
-      "critical_count": 0,
-      "journey_success_pct": 0.0,
-      "checkout_failures_today": 6,
-      "page_scores": {
-        "Homepage": 58,
-        "Shop All": 66,
-        "FNM": 58,
-        "H50+": 72,
-        "Fiber Fix": 54,
-        "Plant Protein Roti": 57,
-        "Berries": 61,
-        "Orange": 46,
-        "Pineapple": 51,
-        "Mango": 48,
-        "Assorted": 56,
-        "Milk Mix Strawberry": 54,
-        "Milk Mix Vanilla": 64,
-        "Milk Mix Chocolate": 85,
-        "Slimbiotics": 50,
-        "Weight Management": 85
-      }
-    },
     {
       "date": "2026-12-21",
       "business_score": 37.3,
@@ -2557,6 +2531,32 @@
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 4,
+      "page_scores": {
+        "Homepage": 79,
+        "Shop All": 70,
+        "FNM": 63,
+        "H50+": 61,
+        "Fiber Fix": 78,
+        "Plant Protein Roti": 61,
+        "Berries": 50,
+        "Orange": 58,
+        "Pineapple": 61,
+        "Mango": 53,
+        "Assorted": 44,
+        "Milk Mix Strawberry": 64,
+        "Milk Mix Vanilla": 63,
+        "Milk Mix Chocolate": 62,
+        "Slimbiotics": 46,
+        "Weight Management": 56
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "business_score": 37.6,
+      "average_score": 41.51,
+      "critical_count": 0,
+      "journey_success_pct": 0.0,
+      "checkout_failures_today": 1,
       "page_scores": {
         "Homepage": 79,
         "Shop All": 70,
