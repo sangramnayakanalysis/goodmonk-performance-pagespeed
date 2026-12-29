@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T17:10:29+05:30",
-  "business_score": 39.7,
+  "generated_at": "2026-12-29T17:22:55+05:30",
+  "business_score": 38.8,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
     "performance": 41.9,
     "journey": 0.0,
-    "alerts": 80.0,
+    "alerts": 75.0,
     "availability": 70.0
   },
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 3,
-  "pages_slower_than_yesterday": 6,
+  "pages_slower_than_yesterday": 8,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
@@ -32,7 +32,13 @@
       "top_issue_title": "Reduce unused JavaScript"
     },
     {
-      "name": "Fiber Fix",
+      "name": "Shop All",
+      "score": 59,
+      "status_color": "yellow",
+      "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "FNM",
       "score": 59,
       "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
@@ -41,12 +47,6 @@
       "name": "Berries",
       "score": 59,
       "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
-      "name": "Homepage",
-      "score": 60,
-      "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     }
   ],
@@ -2380,18 +2380,18 @@
     },
     {
       "date": "2026-12-29",
-      "business_score": 39.7,
-      "average_score": 41.87,
+      "business_score": 38.8,
+      "average_score": 41.9,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 60,
-        "Shop All": 71,
-        "FNM": 72,
-        "H50+": 67,
-        "Fiber Fix": 59,
-        "Plant Protein Roti": 82,
+        "Homepage": 66,
+        "Shop All": 59,
+        "FNM": 59,
+        "H50+": 61,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 77,
         "Berries": 59,
         "Orange": 61,
         "Pineapple": 57,
@@ -2552,18 +2552,18 @@
     },
     {
       "date": "2026-12-29",
-      "business_score": 39.7,
-      "average_score": 41.87,
+      "business_score": 38.8,
+      "average_score": 41.9,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 60,
-        "Shop All": 71,
-        "FNM": 72,
-        "H50+": 67,
-        "Fiber Fix": 59,
-        "Plant Protein Roti": 82,
+        "Homepage": 66,
+        "Shop All": 59,
+        "FNM": 59,
+        "H50+": 61,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 77,
         "Berries": 59,
         "Orange": 61,
         "Pineapple": 57,
