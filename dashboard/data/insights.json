@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-31T02:49:31+05:30",
-  "business_score": 39.8,
+  "generated_at": "2026-12-31T04:06:48+05:30",
+  "business_score": 38.8,
   "business_score_color": "red",
   "business_score_label": "Critical",
   "components": {
-    "performance": 42.0,
+    "performance": 42.1,
     "journey": 0.0,
-    "alerts": 80.0,
+    "alerts": 75.0,
     "availability": 70.0
   },
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 0,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 15
   },
   "top_slow_pages": [
     {
-      "name": "FNM",
-      "score": 56,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
       "name": "Weight Management",
       "score": 56,
       "status_color": "yellow",
       "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "Shop All",
+      "score": 57,
+      "status_color": "yellow",
+      "top_issue_title": "Initial server response time was short"
     },
     {
       "name": "Pineapple",
@@ -38,15 +38,15 @@
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Berries",
+      "name": "Fiber Fix",
       "score": 59,
       "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Assorted",
-      "score": 62,
-      "status_color": "green",
+      "name": "Berries",
+      "score": 59,
+      "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
     }
   ],
@@ -2380,17 +2380,17 @@
     },
     {
       "date": "2026-12-31",
-      "business_score": 39.8,
-      "average_score": 42.05,
+      "business_score": 38.8,
+      "average_score": 42.07,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 80,
-        "Shop All": 80,
-        "FNM": 56,
+        "Homepage": 60,
+        "Shop All": 57,
+        "FNM": 61,
         "H50+": 74,
-        "Fiber Fix": 80,
+        "Fiber Fix": 59,
         "Plant Protein Roti": 69,
         "Berries": 59,
         "Orange": 78,
@@ -2564,17 +2564,17 @@
     },
     {
       "date": "2026-12-31",
-      "business_score": 39.8,
-      "average_score": 42.05,
+      "business_score": 38.8,
+      "average_score": 42.07,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
-        "Homepage": 80,
-        "Shop All": 80,
-        "FNM": 56,
+        "Homepage": 60,
+        "Shop All": 57,
+        "FNM": 61,
         "H50+": 74,
-        "Fiber Fix": 80,
+        "Fiber Fix": 59,
         "Plant Protein Roti": 69,
         "Berries": 59,
         "Orange": 78,
