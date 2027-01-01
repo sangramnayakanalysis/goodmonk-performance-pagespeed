@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-02T00:03:05+05:30",
-  "business_score": 40.9,
-  "business_score_color": "yellow",
-  "business_score_label": "Needs Attention",
+  "generated_at": "2027-01-02T04:33:21+05:30",
+  "business_score": 36.4,
+  "business_score_color": "red",
+  "business_score_label": "Critical",
   "components": {
     "performance": 42.3,
     "journey": 0.0,
-    "alerts": 85.0,
-    "availability": 70.0
+    "alerts": 75.0,
+    "availability": 45.0
   },
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 1,
-  "pages_slower_than_yesterday": 0,
+  "pages_slower_than_yesterday": 3,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
@@ -24,6 +24,12 @@
       "score": 56,
       "status_color": "yellow",
       "top_issue_title": "Reduce unused JavaScript"
+    },
+    {
+      "name": "H50+",
+      "score": 57,
+      "status_color": "yellow",
+      "top_issue_title": "Initial server response time was short"
     },
     {
       "name": "Assorted",
@@ -38,15 +44,9 @@
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Homepage",
-      "score": 60,
-      "status_color": "green",
-      "top_issue_title": "Initial server response time was short"
-    },
-    {
-      "name": "H50+",
-      "score": 63,
-      "status_color": "green",
+      "name": "FNM",
+      "score": 59,
+      "status_color": "yellow",
       "top_issue_title": "Initial server response time was short"
     }
   ],
@@ -2379,18 +2379,18 @@
     },
     {
       "date": "2027-01-02",
-      "business_score": 40.9,
-      "average_score": 42.29,
+      "business_score": 36.4,
+      "average_score": 42.32,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
         "Homepage": 60,
-        "Shop All": 67,
-        "FNM": 79,
-        "H50+": 63,
+        "Shop All": 62,
+        "FNM": 59,
+        "H50+": 57,
         "Fiber Fix": 65,
-        "Plant Protein Roti": 63,
+        "Plant Protein Roti": 81,
         "Berries": 67,
         "Orange": 79,
         "Pineapple": 58,
@@ -2399,7 +2399,8 @@
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 88,
         "Milk Mix Chocolate": 56,
-        "Slimbiotics": 65
+        "Slimbiotics": 65,
+        "Weight Management": 84
       }
     }
   ],
@@ -2561,18 +2562,18 @@
     },
     {
       "date": "2027-01-02",
-      "business_score": 40.9,
-      "average_score": 42.29,
+      "business_score": 36.4,
+      "average_score": 42.32,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 1,
       "page_scores": {
         "Homepage": 60,
-        "Shop All": 67,
-        "FNM": 79,
-        "H50+": 63,
+        "Shop All": 62,
+        "FNM": 59,
+        "H50+": 57,
         "Fiber Fix": 65,
-        "Plant Protein Roti": 63,
+        "Plant Protein Roti": 81,
         "Berries": 67,
         "Orange": 79,
         "Pineapple": 58,
@@ -2581,7 +2582,8 @@
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 88,
         "Milk Mix Chocolate": 56,
-        "Slimbiotics": 65
+        "Slimbiotics": 65,
+        "Weight Management": 84
       }
     }
   ]
