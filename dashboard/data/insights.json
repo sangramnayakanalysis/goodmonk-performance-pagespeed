@@ -1,30 +1,24 @@
 {
-  "generated_at": "2027-01-01T16:11:15+05:30",
-  "business_score": 39.9,
-  "business_score_color": "red",
-  "business_score_label": "Critical",
+  "generated_at": "2027-01-01T23:22:28+05:30",
+  "business_score": 40.9,
+  "business_score_color": "yellow",
+  "business_score_label": "Needs Attention",
   "components": {
     "performance": 42.3,
     "journey": 0.0,
-    "alerts": 80.0,
+    "alerts": 85.0,
     "availability": 70.0
   },
   "overall_website_health": "Needs Attention",
   "customer_journey_health": "red",
   "critical_issues_count": 0,
   "checkout_failures_today": 3,
-  "pages_slower_than_yesterday": 8,
+  "pages_slower_than_yesterday": 7,
   "most_common_issue": {
     "title": "Initial server response time was short",
     "page_count": 13
   },
   "top_slow_pages": [
-    {
-      "name": "Homepage",
-      "score": 56,
-      "status_color": "yellow",
-      "top_issue_title": "Initial server response time was short"
-    },
     {
       "name": "Milk Mix Chocolate",
       "score": 56,
@@ -44,8 +38,14 @@
       "top_issue_title": "Initial server response time was short"
     },
     {
-      "name": "Fiber Fix",
-      "score": 61,
+      "name": "Homepage",
+      "score": 60,
+      "status_color": "green",
+      "top_issue_title": "Initial server response time was short"
+    },
+    {
+      "name": "H50+",
+      "score": 63,
       "status_color": "green",
       "top_issue_title": "Initial server response time was short"
     }
@@ -2380,18 +2380,18 @@
     },
     {
       "date": "2027-01-01",
-      "business_score": 39.9,
-      "average_score": 42.27,
+      "business_score": 40.9,
+      "average_score": 42.29,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 56,
-        "Shop All": 62,
-        "FNM": 62,
-        "H50+": 66,
-        "Fiber Fix": 61,
-        "Plant Protein Roti": 83,
+        "Homepage": 60,
+        "Shop All": 67,
+        "FNM": 79,
+        "H50+": 63,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 63,
         "Berries": 67,
         "Orange": 79,
         "Pineapple": 58,
@@ -2400,8 +2400,7 @@
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 88,
         "Milk Mix Chocolate": 56,
-        "Slimbiotics": 65,
-        "Weight Management": 84
+        "Slimbiotics": 65
       }
     }
   ],
@@ -2564,18 +2563,18 @@
     },
     {
       "date": "2027-01-01",
-      "business_score": 39.9,
-      "average_score": 42.27,
+      "business_score": 40.9,
+      "average_score": 42.29,
       "critical_count": 0,
       "journey_success_pct": 0.0,
       "checkout_failures_today": 3,
       "page_scores": {
-        "Homepage": 56,
-        "Shop All": 62,
-        "FNM": 62,
-        "H50+": 66,
-        "Fiber Fix": 61,
-        "Plant Protein Roti": 83,
+        "Homepage": 60,
+        "Shop All": 67,
+        "FNM": 79,
+        "H50+": 63,
+        "Fiber Fix": 65,
+        "Plant Protein Roti": 63,
         "Berries": 67,
         "Orange": 79,
         "Pineapple": 58,
@@ -2584,8 +2583,7 @@
         "Milk Mix Strawberry": 65,
         "Milk Mix Vanilla": 88,
         "Milk Mix Chocolate": 56,
-        "Slimbiotics": 65,
-        "Weight Management": 84
+        "Slimbiotics": 65
       }
     }
   ]
