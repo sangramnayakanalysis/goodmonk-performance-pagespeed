@@ -290,72 +290,30 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 168,
-    "failed_runs": 33
+    "total_runs": 169,
+    "failed_runs": 34
   },
   {
     "name": "Orange",
     "sheet_name": "Orange",
     "url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-orange",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:02:16",
-      "Performance Score": 79,
-      "Grade": "C",
-      "LCP": 2.93,
-      "Onload": 1.52,
-      "Fully Loaded": 7.17,
-      "TTFB": 0.28,
-      "CLS": 0,
-      "TBT": 0.36,
+      "Date": "2027-01-02",
+      "Time": "06:57:00",
+      "Performance Score": 53,
+      "Grade": "D",
+      "LCP": 7.95,
+      "Onload": 1.51,
+      "Fully Loaded": 7.55,
+      "TTFB": 0.46,
+      "CLS": 0.009,
+      "TBT": 0.59,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Finstant-fruit-drink-mix-orange&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 280\\u00a0ms\", \"savings\": 281, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 460\\u00a0ms\", \"savings\": 460, \"unit\": \"millisecond\"}]",
       "_page_name": "Orange",
       "_sheet_name": "Orange",
       "_url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-orange"
-    },
-    "status_color": "green",
-    "metric_tiers": {
-      "score": "green",
-      "lcp": "yellow",
-      "cls": "green",
-      "ttfb": "green",
-      "tbt": "yellow"
-    },
-    "score_trend": 5,
-    "top_opportunities": [
-      {
-        "title": "Initial server response time was short",
-        "display_value": "Root document took 280\u00a0ms",
-        "savings": 281,
-        "unit": "millisecond"
-      }
-    ],
-    "total_runs": 168,
-    "failed_runs": 40
-  },
-  {
-    "name": "Pineapple",
-    "sheet_name": "Pineapple",
-    "url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-pineapple",
-    "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:01:01",
-      "Performance Score": 58,
-      "Grade": "D",
-      "LCP": 5.93,
-      "Onload": 1.51,
-      "Fully Loaded": 8.34,
-      "TTFB": 0.35,
-      "CLS": 0.004,
-      "TBT": 0.49,
-      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Finstant-fruit-drink-mix-pineapple&form_factor=mobile",
-      "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 350\\u00a0ms\", \"savings\": 346, \"unit\": \"millisecond\"}]",
-      "_page_name": "Pineapple",
-      "_sheet_name": "Pineapple",
-      "_url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-pineapple"
     },
     "status_color": "yellow",
     "metric_tiers": {
@@ -365,16 +323,58 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": -6,
+    "score_trend": -5,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 350\u00a0ms",
-        "savings": 346,
+        "display_value": "Root document took 460\u00a0ms",
+        "savings": 460,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 167,
+    "total_runs": 169,
+    "failed_runs": 40
+  },
+  {
+    "name": "Pineapple",
+    "sheet_name": "Pineapple",
+    "url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-pineapple",
+    "latest": {
+      "Date": "2027-01-02",
+      "Time": "06:56:59",
+      "Performance Score": 82,
+      "Grade": "B",
+      "LCP": 2.78,
+      "Onload": 1.51,
+      "Fully Loaded": 7.88,
+      "TTFB": 0.54,
+      "CLS": 0,
+      "TBT": 0.3,
+      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Finstant-fruit-drink-mix-pineapple&form_factor=mobile",
+      "Status": "OK",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 540\\u00a0ms\", \"savings\": 541, \"unit\": \"millisecond\"}]",
+      "_page_name": "Pineapple",
+      "_sheet_name": "Pineapple",
+      "_url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-pineapple"
+    },
+    "status_color": "green",
+    "metric_tiers": {
+      "score": "green",
+      "lcp": "yellow",
+      "cls": "green",
+      "ttfb": "green",
+      "tbt": "yellow"
+    },
+    "score_trend": 21,
+    "top_opportunities": [
+      {
+        "title": "Initial server response time was short",
+        "display_value": "Root document took 540\u00a0ms",
+        "savings": 541,
+        "unit": "millisecond"
+      }
+    ],
+    "total_runs": 168,
     "failed_runs": 40
   },
   {
@@ -416,49 +416,49 @@
         "unit": "millisecond"
       }
     ],
-    "total_runs": 167,
-    "failed_runs": 29
+    "total_runs": 168,
+    "failed_runs": 30
   },
   {
     "name": "Assorted",
     "sheet_name": "Assorted",
     "url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-assorted",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:01:23",
-      "Performance Score": 57,
+      "Date": "2027-01-02",
+      "Time": "06:57:19",
+      "Performance Score": 62,
       "Grade": "D",
-      "LCP": 5.85,
+      "LCP": 6,
       "Onload": 1.51,
-      "Fully Loaded": 9.09,
-      "TTFB": 0.37,
-      "CLS": 0.009,
-      "TBT": 0.49,
+      "Fully Loaded": 7.72,
+      "TTFB": 0.35,
+      "CLS": 0,
+      "TBT": 0.36,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Finstant-fruit-drink-mix-assorted&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 370\\u00a0ms\", \"savings\": 374, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 360\\u00a0ms\", \"savings\": 355, \"unit\": \"millisecond\"}]",
       "_page_name": "Assorted",
       "_sheet_name": "Assorted",
       "_url": "https://www.goodmonk.in/products/instant-fruit-drink-mix-assorted"
     },
-    "status_color": "yellow",
+    "status_color": "green",
     "metric_tiers": {
-      "score": "yellow",
+      "score": "green",
       "lcp": "red",
       "cls": "green",
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": 5,
+    "score_trend": 18,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 370\u00a0ms",
-        "savings": 374,
+        "display_value": "Root document took 360\u00a0ms",
+        "savings": 355,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 169,
+    "total_runs": 170,
     "failed_runs": 30
   },
   {
@@ -466,19 +466,19 @@
     "sheet_name": "MM_Strawberry",
     "url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix-strawberry",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:01:28",
-      "Performance Score": 65,
+      "Date": "2027-01-02",
+      "Time": "06:57:21",
+      "Performance Score": 69,
       "Grade": "D",
       "LCP": 4.58,
-      "Onload": 1.52,
-      "Fully Loaded": 5.45,
-      "TTFB": 0.26,
+      "Onload": 1.51,
+      "Fully Loaded": 6.86,
+      "TTFB": 0.28,
       "CLS": 0,
-      "TBT": 0.55,
+      "TBT": 0.34,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-superhero-milk-mix-strawberry&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 260\\u00a0ms\", \"savings\": 255, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 290\\u00a0ms\", \"savings\": 285, \"unit\": \"millisecond\"}]",
       "_page_name": "Milk Mix Strawberry",
       "_sheet_name": "MM_Strawberry",
       "_url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix-strawberry"
@@ -491,16 +491,16 @@
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": 1,
+    "score_trend": 5,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 260\u00a0ms",
-        "savings": 255,
+        "display_value": "Root document took 290\u00a0ms",
+        "savings": 285,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 169,
+    "total_runs": 170,
     "failed_runs": 33
   },
   {
@@ -508,19 +508,19 @@
     "sheet_name": "MM_Vanilla",
     "url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix-vanilla",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:02:15",
-      "Performance Score": 88,
-      "Grade": "B",
-      "LCP": 2.55,
-      "Onload": 1.52,
-      "Fully Loaded": 5.34,
-      "TTFB": 0.22,
+      "Date": "2027-01-02",
+      "Time": "06:58:12",
+      "Performance Score": 67,
+      "Grade": "D",
+      "LCP": 7.88,
+      "Onload": 1.51,
+      "Fully Loaded": 5.91,
+      "TTFB": 0.38,
       "CLS": 0,
-      "TBT": 0.23,
+      "TBT": 0.2,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-superhero-milk-mix-vanilla&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 220\\u00a0ms\", \"savings\": 219, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 380\\u00a0ms\", \"savings\": 383, \"unit\": \"millisecond\"}]",
       "_page_name": "Milk Mix Vanilla",
       "_sheet_name": "MM_Vanilla",
       "_url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix-vanilla"
@@ -528,21 +528,21 @@
     "status_color": "green",
     "metric_tiers": {
       "score": "green",
-      "lcp": "yellow",
+      "lcp": "red",
       "cls": "green",
       "ttfb": "green",
       "tbt": "yellow"
     },
-    "score_trend": 23,
+    "score_trend": 4,
     "top_opportunities": [
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 220\u00a0ms",
-        "savings": 219,
+        "display_value": "Root document took 380\u00a0ms",
+        "savings": 383,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 165,
+    "total_runs": 166,
     "failed_runs": 42
   },
   {
@@ -550,22 +550,64 @@
     "sheet_name": "MM_Chocolate",
     "url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:01:51",
-      "Performance Score": 56,
-      "Grade": "D",
-      "LCP": 5.85,
+      "Date": "2027-01-02",
+      "Time": "06:57:44",
+      "Performance Score": 78,
+      "Grade": "C",
+      "LCP": 1.37,
       "Onload": 1.37,
-      "Fully Loaded": 5.8,
-      "TTFB": 0.2,
-      "CLS": 0.009,
-      "TBT": 0.69,
+      "Fully Loaded": 6.43,
+      "TTFB": 0.17,
+      "CLS": 0,
+      "TBT": 0.65,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-superhero-milk-mix&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,676\\u00a0KiB\", \"savings\": 300, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 200\\u00a0ms\", \"savings\": 199, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 170\\u00a0ms\", \"savings\": 173, \"unit\": \"millisecond\"}]",
       "_page_name": "Milk Mix Chocolate",
       "_sheet_name": "MM_Chocolate",
       "_url": "https://www.goodmonk.in/products/good-monk-superhero-milk-mix"
+    },
+    "status_color": "green",
+    "metric_tiers": {
+      "score": "green",
+      "lcp": "green",
+      "cls": "green",
+      "ttfb": "green",
+      "tbt": "red"
+    },
+    "score_trend": 16,
+    "top_opportunities": [
+      {
+        "title": "Initial server response time was short",
+        "display_value": "Root document took 170\u00a0ms",
+        "savings": 173,
+        "unit": "millisecond"
+      }
+    ],
+    "total_runs": 169,
+    "failed_runs": 34
+  },
+  {
+    "name": "Slimbiotics",
+    "sheet_name": "Slimbiotics",
+    "url": "https://www.goodmonk.in/products/good-monk-slimbiotics",
+    "latest": {
+      "Date": "2027-01-02",
+      "Time": "06:58:06",
+      "Performance Score": 54,
+      "Grade": "D",
+      "LCP": 5.78,
+      "Onload": 1.37,
+      "Fully Loaded": 5.17,
+      "TTFB": 0.19,
+      "CLS": 0,
+      "TBT": 0.91,
+      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-slimbiotics&form_factor=mobile",
+      "Status": "OK",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,702\\u00a0KiB\", \"savings\": 600, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 190\\u00a0ms\", \"savings\": 188, \"unit\": \"millisecond\"}, {\"title\": \"Reduce unused CSS\", \"display_value\": \"Est savings of 46\\u00a0KiB\", \"savings\": 150, \"unit\": \"millisecond\"}]",
+      "_page_name": "Slimbiotics",
+      "_sheet_name": "Slimbiotics",
+      "_url": "https://www.goodmonk.in/products/good-monk-slimbiotics"
     },
     "status_color": "yellow",
     "metric_tiers": {
@@ -575,70 +617,28 @@
       "ttfb": "green",
       "tbt": "red"
     },
-    "score_trend": 5,
+    "score_trend": 8,
     "top_opportunities": [
       {
         "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,676\u00a0KiB",
-        "savings": 300,
+        "display_value": "Est savings of 1,702\u00a0KiB",
+        "savings": 600,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 200\u00a0ms",
-        "savings": 199,
+        "display_value": "Root document took 190\u00a0ms",
+        "savings": 188,
+        "unit": "millisecond"
+      },
+      {
+        "title": "Reduce unused CSS",
+        "display_value": "Est savings of 46\u00a0KiB",
+        "savings": 150,
         "unit": "millisecond"
       }
     ],
     "total_runs": 168,
-    "failed_runs": 34
-  },
-  {
-    "name": "Slimbiotics",
-    "sheet_name": "Slimbiotics",
-    "url": "https://www.goodmonk.in/products/good-monk-slimbiotics",
-    "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:01:52",
-      "Performance Score": 65,
-      "Grade": "D",
-      "LCP": 5.85,
-      "Onload": 1.36,
-      "Fully Loaded": 4.93,
-      "TTFB": 0.26,
-      "CLS": 0,
-      "TBT": 0.4,
-      "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-slimbiotics&form_factor=mobile",
-      "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,701\\u00a0KiB\", \"savings\": 300, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 260\\u00a0ms\", \"savings\": 259, \"unit\": \"millisecond\"}]",
-      "_page_name": "Slimbiotics",
-      "_sheet_name": "Slimbiotics",
-      "_url": "https://www.goodmonk.in/products/good-monk-slimbiotics"
-    },
-    "status_color": "green",
-    "metric_tiers": {
-      "score": "green",
-      "lcp": "red",
-      "cls": "green",
-      "ttfb": "green",
-      "tbt": "yellow"
-    },
-    "score_trend": 5,
-    "top_opportunities": [
-      {
-        "title": "Reduce unused JavaScript",
-        "display_value": "Est savings of 1,701\u00a0KiB",
-        "savings": 300,
-        "unit": "millisecond"
-      },
-      {
-        "title": "Initial server response time was short",
-        "display_value": "Root document took 260\u00a0ms",
-        "savings": 259,
-        "unit": "millisecond"
-      }
-    ],
-    "total_runs": 167,
     "failed_runs": 26
   },
   {
@@ -646,47 +646,53 @@
     "sheet_name": "Weight Management",
     "url": "https://www.goodmonk.in/products/good-monk-weight-management-program",
     "latest": {
-      "Date": "2027-01-01",
-      "Time": "07:02:11",
-      "Performance Score": 84,
-      "Grade": "B",
-      "LCP": 1.38,
+      "Date": "2027-01-02",
+      "Time": "06:58:29",
+      "Performance Score": 56,
+      "Grade": "D",
+      "LCP": 6.21,
       "Onload": 1.38,
-      "Fully Loaded": 6.85,
-      "TTFB": 0.18,
+      "Fully Loaded": 5.64,
+      "TTFB": 0.16,
       "CLS": 0,
-      "TBT": 0.39,
+      "TBT": 0.64,
       "Report URL": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-weight-management-program&form_factor=mobile",
       "Status": "OK",
-      "Top Opportunities": "[{\"title\": \"Avoid multiple page redirects\", \"display_value\": \"Est savings of 760\\u00a0ms\", \"savings\": 756.03, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 190\\u00a0ms\", \"savings\": 185, \"unit\": \"millisecond\"}]",
+      "Top Opportunities": "[{\"title\": \"Reduce unused JavaScript\", \"display_value\": \"Est savings of 1,701\\u00a0KiB\", \"savings\": 760, \"unit\": \"millisecond\"}, {\"title\": \"Avoid multiple page redirects\", \"display_value\": \"Est savings of 760\\u00a0ms\", \"savings\": 755.16, \"unit\": \"millisecond\"}, {\"title\": \"Initial server response time was short\", \"display_value\": \"Root document took 160\\u00a0ms\", \"savings\": 162, \"unit\": \"millisecond\"}]",
       "_page_name": "Weight Management",
       "_sheet_name": "Weight Management",
       "_url": "https://www.goodmonk.in/products/good-monk-weight-management-program"
     },
-    "status_color": "green",
+    "status_color": "yellow",
     "metric_tiers": {
-      "score": "green",
-      "lcp": "green",
+      "score": "yellow",
+      "lcp": "red",
       "cls": "green",
       "ttfb": "green",
-      "tbt": "yellow"
+      "tbt": "red"
     },
-    "score_trend": 34,
+    "score_trend": 0,
     "top_opportunities": [
+      {
+        "title": "Reduce unused JavaScript",
+        "display_value": "Est savings of 1,701\u00a0KiB",
+        "savings": 760,
+        "unit": "millisecond"
+      },
       {
         "title": "Avoid multiple page redirects",
         "display_value": "Est savings of 760\u00a0ms",
-        "savings": 756.03,
+        "savings": 755.16,
         "unit": "millisecond"
       },
       {
         "title": "Initial server response time was short",
-        "display_value": "Root document took 190\u00a0ms",
-        "savings": 185,
+        "display_value": "Root document took 160\u00a0ms",
+        "savings": 162,
         "unit": "millisecond"
       }
     ],
-    "total_runs": 169,
+    "total_runs": 170,
     "failed_runs": 31
   }
 ]
